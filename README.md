@@ -4,7 +4,9 @@
 [![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698/Surajgupta885333/bed-hostage-negotiation/rank.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698)
 [![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698/Surajgupta885333/bed-hostage-negotiation/reward.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698)
 
-The bed's own one-line excuse for not letting you get up, written by a tiny program.
+The bed makes its case: it warmed your exact spot, kept one side of
+the pillow cool, and the alternative is a cold floor full of
+responsibilities. Five more minutes is a negotiation it is winning.
 
 ## Run it
 
@@ -14,7 +16,8 @@ MAKEFUN_OUTPUT_DIR=out node main.ts
 cat out/entry.txt
 ```
 
-The program writes its entry text to `entry.txt` in the output directory (`/output` by default).
+`main.ts` checks the line against the 280-character cap before writing
+it to `entry.txt` in the output directory (`/output` by default).
 
 ---
 
